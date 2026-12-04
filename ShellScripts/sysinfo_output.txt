@@ -1,0 +1,23 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Yash Sharma
+Roll Number: 2601730052
+Date: Fri Dec  4 13:53:49 UTC 2026
+------------------------------------------
+CPU INFORMATION
+CPU Model: 12th Gen Intel(R) Core(TM) i3-1215U
+Number of Cores: 4
+------------------------------------------
+MEMORY INFORMATION
+Total Memory: 3.7Gi
+Used Memory: 434Mi
+------------------------------------------
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+    724 wsl-pro-service  0.1
+      1 systemd          0.0
+    314 Relay(315)       0.0
+------------------------------------------
+Report generated successfully.
+==========================================

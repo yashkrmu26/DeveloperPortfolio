@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yash Sharma - Computer Science student and aspiring software developer.">
+    <title>Yash Sharma | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a, #1e40af);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #dbeafe;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 16px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            z-index: 10;
+        }
+
+        nav a {
+            color: #1e40af;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #2563eb;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            background: white;
+            margin: 25px 0;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #1e40af;
+            margin-bottom: 18px;
+            font-size: 27px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 8px 17px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .project-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 22px;
+            transition: transform 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .project-card h3 {
+            color: #0f172a;
+            margin-bottom: 10px;
+        }
+
+        .project-card a, .contact a {
+            color: #2563eb;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .project-card a:hover, .contact a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 22px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            section {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Yash Sharma</h1>
+        <p>B.Tech Computer Science and Engineering Student</p>
+        <p>K.R. Mangalam University, Gurugram | Batch 2026–2030</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a Computer Science and Engineering student at K.R. Mangalam
+                University, interested in software development and technology.
+                I am developing my programming skills in Python, Linux, and
+                Shell Scripting while learning Git, GitHub, and REST API
+                interaction. My goal is to strengthen my technical foundation,
+                build practical projects, and prepare for future internship
+                opportunities.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <div class="skills">
+                <span class="skill">Python</span>
+                <span class="skill">Bash</span>
+                <span class="skill">Linux</span>
+                <span class="skill">Git</span>
+                <span class="skill">GitHub</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">VS Code</span>
+                <span class="skill">Postman</span>
+                <span class="skill">REST APIs</span>
+                <span class="skill">Markdown</span>
+                <span class="skill">MySQL</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="project-card">
+                <h3>DeveloperPortfolio</h3>
+                <p>
+                    A professional developer portfolio showcasing my
+                    programming journey, Linux practical work, Shell Scripts,
+                    Git and GitHub workflows, REST API interaction,
+                    technical resume, and learning roadmap.
+                </p>
+                <br>
+                <a href="https://github.com/yashkrmu26/DeveloperPortfolio"
+                   target="_blank" rel="noopener noreferrer">
+                    View Project on GitHub →
+                </a>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact Me</h2>
+            <p>
+                GitHub:
+                <a href="https://github.com/yashkrmu26"
+                   target="_blank" rel="noopener noreferrer">
+                    github.com/yashkrmu26
+                </a>
+            </p>
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/yash-sharma-41384a434/"
+                   target="_blank" rel="noopener noreferrer">
+                    View LinkedIn Profile
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Yash Sharma | Developer Portfolio</p>
+    </footer>
+
+</body>
+</html>
